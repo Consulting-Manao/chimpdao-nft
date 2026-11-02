@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 
+// The Radicle mark (a disc and a ringed square), as served by radicle.network/radicle.svg.
 const RadicleIcon = ({ className }: { className?: string }) => (
-  <svg viewBox="0 0 24 24" className={className || "w-5 h-5"} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <circle cx="12" cy="12" r="2.5" />
-    <circle cx="12" cy="12" r="6" />
-    <circle cx="12" cy="12" r="9.5" />
+  <svg viewBox="0 0 44 22" className={className || "w-6 h-3"} fill="currentColor">
+    <path d="M44 22H22V0H44V22ZM32.999 3.75C28.9895 3.75011 25.7393 7.00122 25.7393 11.0107C25.7395 15.0201 28.9897 18.2704 32.999 18.2705C37.0085 18.2705 40.2586 15.0202 40.2588 11.0107C40.2588 7.00116 37.0086 3.75 32.999 3.75Z" />
+    <path d="M5.17188 10.9966C5.17188 7.77682 7.78204 5.16666 11.0019 5.16666C14.2217 5.16666 16.8318 7.77682 16.8318 10.9966C16.8318 14.2165 14.2217 16.8266 11.0019 16.8266C7.78204 16.8266 5.17188 14.2165 5.17188 10.9966Z" />
   </svg>
 );
 
