@@ -44,6 +44,13 @@ const PrivacyPolicy = () => {
                 </a>
               </p>
               <p className="text-white/70 leading-relaxed">
+                The{" "}
+                <a href="https://chimpdao.xyz/terms/" className="text-chimp-purple hover:underline">
+                  terms of use
+                </a>{" "}
+                of the app and the cards are on chimpdao.xyz too.
+              </p>
+              <p className="text-white/70 leading-relaxed">
                 In short, this website shows each card's collectible from public data, sets no cookies and loads no analytics.
               </p>
             </section>

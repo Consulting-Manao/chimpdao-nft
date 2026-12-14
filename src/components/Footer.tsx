@@ -34,7 +34,7 @@ const DiscordIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-const IOS_APP_URL = "https://apps.apple.com/fr/app/chimpdao/id6757618362";
+const IOS_APP_URL = "https://apps.apple.com/app/chimpdao/id6757618362";
 
 const socialLinks = [
   { label: "ChimpDAO", href: "https://chimpdao.xyz", icon: GlobeIcon },
@@ -114,13 +114,19 @@ export function Footer() {
               <span className="font-medium">SCF</span>
             </a>
 
-            {/* Privacy + Copyright */}
+            {/* Privacy, the terms of use on chimpdao.xyz, copyright */}
             <Link
               to="/privacy"
               className="hover:text-foreground transition-colors"
             >
               Privacy
             </Link>
+            <a
+              href="https://chimpdao.xyz/terms/"
+              className="hover:text-foreground transition-colors"
+            >
+              Terms
+            </a>
             <span>© 2026 ChimpDAO</span>
           </div>
         </div>
